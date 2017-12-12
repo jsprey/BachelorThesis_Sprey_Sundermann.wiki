@@ -30,3 +30,4 @@ Benutzung in plugin.xml in FM.UI
 
 - FactoryManager Nullcheck in ActivatorKlasse
 - Chekbox für neue FeatureModelling Projekte für Extended Feature Models wenn installiert ist.
+-Kontextmenü auf extended feature models für featureide fehlt
